@@ -1,0 +1,35 @@
+name: Build Android
+on:
+  workflow_dispatch:
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Setup Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+      - name: Web ko Build karo
+        run: |
+          npm install
+          npm run build
+      - name: Web ko Android me badlo
+        run: |
+          npx cap add android || true
+          npx cap sync android
+      - name: APK banao
+        run: |
+          cd android
+          chmod +x gradlew
+          ./gradlew assembleDebug
+      - name: APK Upload karo
+        uses: actions/upload-artifact@v4
+        with:
+          name: apna-hisab-apk
+          path: android/app/build/outputs/apk/debug/app-debug.apk
