@@ -4,7 +4,6 @@ import {
   Award,
   Bell,
   CheckCircle2,
-  Download,
   Fingerprint,
   Headphones,
   KeyRound,
@@ -508,26 +507,6 @@ export const SimpleSettingsScreen: React.FC<SimpleSettingsScreenProps> = ({
           </div>
         )}
 
-        {/* Complete Android Studio Project ZIP Download */}
-        <div className="flex items-center justify-between gap-3 p-4 sm:p-5">
-          <div className="flex items-center gap-3">
-            <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-emerald-50 text-[#0B7A43]">
-              <Download className="h-5 w-5" />
-            </span>
-            <div>
-              <p className="text-sm font-extrabold text-zinc-950">Complete Project ZIP (APK / AAB)</p>
-              <p className="text-xs text-zinc-500">Full Android Studio, Gradle &amp; source code archive</p>
-            </div>
-          </div>
-          <a
-            href="/Apna-Hisaab-Android-Project.zip"
-            download="Apna-Hisaab-Android-Project.zip"
-            className="inline-flex min-h-[40px] shrink-0 items-center gap-1.5 rounded-xl bg-[#0B7A43] px-3.5 text-xs font-extrabold text-white shadow-xs transition-all hover:brightness-105"
-          >
-            <Download className="h-3.5 w-3.5" />
-            <span>DOWNLOAD ZIP</span>
-          </a>
-        </div>
       </div>
     </div>
   );

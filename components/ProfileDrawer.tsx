@@ -4,7 +4,6 @@ import {
   BarChart3,
   CheckSquare,
   ChevronRight,
-  Download,
   FileText,
   Grid2X2,
   Headphones,
@@ -249,17 +248,8 @@ export const ProfileDrawer: React.FC<ProfileDrawerProps> = ({
           })}
         </div>
 
-        {/* Direct Project ZIP Download + Bottom 10-Language Selector */}
+        {/* Bottom 10-Language Selector */}
         <div className="border-t border-zinc-100 bg-[#FFF8F0] p-4 space-y-3">
-          <a
-            href="/Apna-Hisaab-Android-Project.zip"
-            download="Apna-Hisaab-Android-Project.zip"
-            className="flex min-h-[42px] w-full items-center justify-center gap-2 rounded-xl bg-[#0B7A43] px-3.5 text-xs font-extrabold text-white shadow-xs transition-all hover:brightness-105 active:scale-[0.99]"
-          >
-            <Download className="h-4 w-4" />
-            <span>DOWNLOAD ZIP</span>
-          </a>
-
           <div className="flex items-center justify-between gap-3">
             <span className="text-xs font-bold text-zinc-700 shrink-0">
               {strings.drawerLanguageLabel}
